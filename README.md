@@ -12,12 +12,12 @@ Build, inspect, benchmark, and operate AI-native developer workflows\.
 
 | Repository | Role | Purpose |
 | --- | --- | --- |
-| [`claude-buddy-studio`](https://github.com/Way-To-AGI/claude-buddy-studio) ![stars](https://img.shields.io/github/stars/Way--To--AGI/claude--buddy--studio?style=flat-square&label=%E2%98%85) | CUSTOMIZE | A CLI/TUI wizard for generating, applying, restoring, and diagnosing Claude Code buddy profiles\. |
-| [`lmstudio-zh-help`](https://github.com/Way-To-AGI/lmstudio-zh-help) ![stars](https://img.shields.io/github/stars/Way--To--AGI/lmstudio--zh--help?style=flat-square&label=%E2%98%85) | ACCELERATE | A reversible cross-platform LM Studio mirror switcher for faster model downloads in China\. |
-| [`mul-ai-model-token-speed-test`](https://github.com/Way-To-AGI/mul-ai-model-token-speed-test) ![stars](https://img.shields.io/github/stars/Way--To--AGI/mul--ai--model--token--speed--test?style=flat-square&label=%E2%98%85) | BENCHMARK | A React dashboard for side-by-side AI API latency and token-speed testing\. |
-| [`ai-chess`](https://github.com/Way-To-AGI/ai-chess) ![stars](https://img.shields.io/github/stars/Way--To--AGI/ai--chess?style=flat-square&label=%E2%98%85) | EXPERIMENT | An AI-versus-AI chess arena with move history and multi-model support\. |
-| [`ngm`](https://github.com/Way-To-AGI/ngm) ![stars](https://img.shields.io/github/stars/Way--To--AGI/ngm?style=flat-square&label=%E2%98%85) | OPERATE | A bilingual Go TUI for managing global npm packages across Node version managers\. |
-| [`remove_cursor_custom_mode`](https://github.com/Way-To-AGI/remove_cursor_custom_mode) ![stars](https://img.shields.io/github/stars/Way--To--AGI/remove__cursor__custom__mode?style=flat-square&label=%E2%98%85) | RECOVER | A cross-platform Cursor custom-mode manager with backups and protected deletion\. |
+| [`claude-buddy-studio`](https://github.com/Way-To-AGI/claude-buddy-studio) ![stars](https://img.shields.io/github/stars/Way-To-AGI/claude-buddy-studio?style=flat-square&label=%E2%98%85) | CUSTOMIZE | A CLI/TUI wizard for generating, applying, restoring, and diagnosing Claude Code buddy profiles\. |
+| [`lmstudio-zh-help`](https://github.com/Way-To-AGI/lmstudio-zh-help) ![stars](https://img.shields.io/github/stars/Way-To-AGI/lmstudio-zh-help?style=flat-square&label=%E2%98%85) | ACCELERATE | A reversible cross-platform LM Studio mirror switcher for faster model downloads in China\. |
+| [`mul-ai-model-token-speed-test`](https://github.com/Way-To-AGI/mul-ai-model-token-speed-test) ![stars](https://img.shields.io/github/stars/Way-To-AGI/mul-ai-model-token-speed-test?style=flat-square&label=%E2%98%85) | BENCHMARK | A React dashboard for side-by-side AI API latency and token-speed testing\. |
+| [`ai-chess`](https://github.com/Way-To-AGI/ai-chess) ![stars](https://img.shields.io/github/stars/Way-To-AGI/ai-chess?style=flat-square&label=%E2%98%85) | EXPERIMENT | An AI-versus-AI chess arena with move history and multi-model support\. |
+| [`ngm`](https://github.com/Way-To-AGI/ngm) ![stars](https://img.shields.io/github/stars/Way-To-AGI/ngm?style=flat-square&label=%E2%98%85) | OPERATE | A bilingual Go TUI for managing global npm packages across Node version managers\. |
+| [`remove_cursor_custom_mode`](https://github.com/Way-To-AGI/remove_cursor_custom_mode) ![stars](https://img.shields.io/github/stars/Way-To-AGI/remove_cursor_custom_mode?style=flat-square&label=%E2%98%85) | RECOVER | A cross-platform Cursor custom-mode manager with backups and protected deletion\. |
 
 ## Closed-loop architecture
 
