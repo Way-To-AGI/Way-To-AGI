@@ -1,44 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="WAY TO AGI closed loop architecture" data-mode="dark">
-      <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131A"/><stop offset="1" stop-color="#10141F"/></linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0EA5E9"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#17313C" stroke-width="1"/></pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-    <clipPath id="frame"><rect x="1" y="1" width="1198" height="358" rx="18"/></clipPath>
-  </defs><style>
-    text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}
-    .label{font-size:12px;letter-spacing:3px;font-weight:700}.micro{font-size:10px;letter-spacing:2px}
-    .flow{stroke-dasharray:7 9;animation:flow 8s linear infinite}.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.4s ease-in-out infinite}
-    .orbit{transform-box:fill-box;transform-origin:center;animation:orbit 24s linear infinite}.blink{animation:blink 2s ease-in-out infinite}
-    @keyframes flow{to{stroke-dashoffset:-160}}@keyframes pulse{50%{opacity:.35;transform:scale(.72)}}
-    @keyframes orbit{to{transform:rotate(360deg)}}@keyframes blink{50%{opacity:.35}}
-    @media(prefers-reduced-motion:reduce){.flow,.pulse,.orbit,.blink{animation:none}}
-  </style><rect width="1200" height="330" rx="18" fill="url(#bg)"/><rect width="1200" height="330" rx="18" fill="url(#grid)" opacity=".7"/>
-      <text x="28" y="34" class="label" fill="#0EA5E9">CLOSED LOOP / ARCHITECTURE MAP</text><text x="1170" y="34" text-anchor="end" class="micro" fill="#8BA9B5">07 NODES · ONE SYSTEM</text>
-      <path d="M600.0 60.0L936.2 99.2L1019.2 187.1L786.6 257.7L413.4 257.7L180.8 187.1L263.8 99.2Z" fill="none" stroke="#2B4A57" stroke-width="2"/><path class="flow" d="M600.0 60.0L936.2 99.2L1019.2 187.1L786.6 257.7L413.4 257.7L180.8 187.1L263.8 99.2Z" fill="none" stroke="url(#accent)" stroke-width="2"/>
-      <g transform="translate(600 164)"><circle r="62" fill="#0C1C24" stroke="#2B4A57"/><circle class="orbit" r="48" fill="none" stroke="url(#accent)" stroke-width="2" stroke-dasharray="5 8"/>
-      <circle r="23" fill="#07131A" stroke="#0EA5E9" filter="url(#glow)"/><circle class="pulse" r="6" fill="#0EA5E9"/>
-      <text y="84" text-anchor="middle" class="micro" fill="#8BA9B5">AI DEVELOPER TOOLING</text></g><g><circle cx="600.0" cy="60.0" r="15" fill="#0C1C24" stroke="#0EA5E9" stroke-width="2"/><circle class="pulse" cx="600.0" cy="60.0" r="4" fill="#0EA5E9"/>
-        <text x="600.0" y="42.0" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">CUSTOMIZE</text>
-        <text x="600.0" y="54.0" text-anchor="middle" font-size="8" fill="#8BA9B5">claude-buddy-studio</text>
-        <text x="600.0" y="63.0" text-anchor="middle" font-size="8" fill="#0EA5E9">01</text></g><g><circle cx="936.2" cy="99.2" r="15" fill="#0C1C24" stroke="#0EA5E9" stroke-width="2"/><circle class="pulse" cx="936.2" cy="99.2" r="4" fill="#0EA5E9"/>
-        <text x="936.2" y="81.2" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">ACCELERATE</text>
-        <text x="936.2" y="93.2" text-anchor="middle" font-size="8" fill="#8BA9B5">lmstudio-zh-help</text>
-        <text x="936.2" y="102.2" text-anchor="middle" font-size="8" fill="#0EA5E9">02</text></g><g><circle cx="1019.2" cy="187.1" r="15" fill="#0C1C24" stroke="#0EA5E9" stroke-width="2"/><circle class="pulse" cx="1019.2" cy="187.1" r="4" fill="#0EA5E9"/>
-        <text x="1019.2" y="217.1" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">BENCHMARK</text>
-        <text x="1019.2" y="229.1" text-anchor="middle" font-size="8" fill="#8BA9B5">mul-ai-model-token-speed…</text>
-        <text x="1019.2" y="190.1" text-anchor="middle" font-size="8" fill="#0EA5E9">03</text></g><g><circle cx="786.6" cy="257.7" r="15" fill="#0C1C24" stroke="#8B5CF6" stroke-width="2"/><circle class="pulse" cx="786.6" cy="257.7" r="4" fill="#8B5CF6"/>
-        <text x="786.6" y="287.7" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">EXPERIMENT</text>
-        <text x="786.6" y="299.7" text-anchor="middle" font-size="8" fill="#8BA9B5">ai-chess</text>
-        <text x="786.6" y="260.7" text-anchor="middle" font-size="8" fill="#8B5CF6">04</text></g><g><circle cx="413.4" cy="257.7" r="15" fill="#0C1C24" stroke="#8B5CF6" stroke-width="2"/><circle class="pulse" cx="413.4" cy="257.7" r="4" fill="#8B5CF6"/>
-        <text x="413.4" y="287.7" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">OPERATE</text>
-        <text x="413.4" y="299.7" text-anchor="middle" font-size="8" fill="#8BA9B5">ngm</text>
-        <text x="413.4" y="260.7" text-anchor="middle" font-size="8" fill="#8B5CF6">05</text></g><g><circle cx="180.8" cy="187.1" r="15" fill="#0C1C24" stroke="#8B5CF6" stroke-width="2"/><circle class="pulse" cx="180.8" cy="187.1" r="4" fill="#8B5CF6"/>
-        <text x="180.8" y="217.1" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">RECOVER</text>
-        <text x="180.8" y="229.1" text-anchor="middle" font-size="8" fill="#8BA9B5">remove_cursor_custom_mode</text>
-        <text x="180.8" y="190.1" text-anchor="middle" font-size="8" fill="#8B5CF6">06</text></g><g><circle cx="263.8" cy="99.2" r="15" fill="#0C1C24" stroke="#8B5CF6" stroke-width="2"/><circle class="pulse" cx="263.8" cy="99.2" r="4" fill="#8B5CF6"/>
-        <text x="263.8" y="81.2" text-anchor="middle" font-size="10" font-weight="700" fill="#E7F7FC">MONITOR</text>
-        <text x="263.8" y="93.2" text-anchor="middle" font-size="8" fill="#8BA9B5">Trae-use-status</text>
-        <text x="263.8" y="102.2" text-anchor="middle" font-size="8" fill="#8B5CF6">07</text></g>
-      <rect x="1" y="1" width="1198" height="328" rx="18" fill="none" stroke="#8B5CF6" stroke-opacity=".55"/>
-    </svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-label="Way To AGI toolchain system map">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06131B"/><stop offset="1" stop-color="#0B1B25"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#15313E" stroke-width="1"/></pattern><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono",monospace}.micro{font-size:10px;letter-spacing:2px}.dash{stroke-dasharray:8 10;animation:flow 9s linear infinite}.pulse{animation:pulse 2.4s ease-in-out infinite}@keyframes flow{to{stroke-dashoffset:-180}}@keyframes pulse{50%{opacity:.3}}@media(prefers-reduced-motion:reduce){.dash,.pulse{animation:none}}</style>
+  <rect width="1200" height="390" rx="18" fill="url(#bg)"/><rect width="1200" height="390" rx="18" fill="url(#grid)" opacity=".7"/>
+  <text x="28" y="36" font-size="12" font-weight="700" letter-spacing="2.5" fill="#00A7D6">SYSTEM MAP / FROM IDEA TO SAFE OPERATION</text><text x="1172" y="36" text-anchor="end" class="micro" fill="#7596A4">04 PILLARS · ONE TOOLCHAIN</text><path d="M0 54H1200" stroke="#21414F"/>
+  <path d="M164 170H1038" stroke="#21414F" stroke-width="2"/><path class="dash" d="M164 170H1038" stroke="#00A7D6" stroke-width="2"/>
+  <g transform="translate(48 82)"><rect width="230" height="212" rx="12" fill="#091D27" stroke="#21414F"/><path d="M0 54H230" stroke="#21414F"/><text x="18" y="27" class="micro" fill="#7596A4">01</text><text x="212" y="27" text-anchor="end" class="micro" fill="#00A7D6">CREATE</text><circle cx="116" cy="88" r="18" fill="#0C2631" stroke="#00A7D6" filter="url(#glow)"/><path d="M107 88h18M116 79v18" stroke="#00A7D6"/><text x="18" y="132" font-size="15" font-weight="700" fill="#EAF8FC">DESKTOP SURFACES</text><text x="18" y="156" font-size="10" fill="#7596A4">codex-theme-studio</text><text x="18" y="174" font-size="10" fill="#7596A4">cursor-theme-studio</text><path d="M18 192H212" stroke="#21414F"/><text x="18" y="207" font-size="9" fill="#00A7D6">DESIGN → PREVIEW → APPLY</text></g>
+  <g transform="translate(340 82)"><rect width="230" height="212" rx="12" fill="#091D27" stroke="#21414F"/><path d="M0 54H230" stroke="#21414F"/><text x="18" y="27" class="micro" fill="#7596A4">02</text><text x="212" y="27" text-anchor="end" class="micro" fill="#00A7D6">CUSTOMIZE</text><circle cx="116" cy="88" r="18" fill="#0C2631" stroke="#00A7D6"/><path d="M108 82h16M108 88h16M108 94h10" stroke="#00A7D6"/><text x="18" y="132" font-size="15" font-weight="700" fill="#EAF8FC">AGENT WORKFLOWS</text><text x="18" y="156" font-size="10" fill="#7596A4">claude-buddy-studio</text><text x="18" y="174" font-size="10" fill="#7596A4">guided configuration</text><path d="M18 192H212" stroke="#21414F"/><text x="18" y="207" font-size="9" fill="#00A7D6">GENERATE → DIAGNOSE → RESTORE</text></g>
+  <g transform="translate(632 82)"><rect width="230" height="212" rx="12" fill="#091D27" stroke="#21414F"/><path d="M0 54H230" stroke="#21414F"/><text x="18" y="27" class="micro" fill="#7596A4">03</text><text x="212" y="27" text-anchor="end" class="micro" fill="#00A7D6">BENCHMARK</text><circle cx="116" cy="88" r="18" fill="#0C2631" stroke="#00A7D6"/><path d="M106 96l7-10 6 5 7-13" stroke="#00A7D6" fill="none"/><text x="18" y="132" font-size="15" font-weight="700" fill="#EAF8FC">MODEL LAB</text><text x="18" y="156" font-size="10" fill="#7596A4">token-speed-test</text><text x="18" y="174" font-size="10" fill="#7596A4">ai-chess</text><path d="M18 192H212" stroke="#21414F"/><text x="18" y="207" font-size="9" fill="#00A7D6">MEASURE → COMPARE → LEARN</text></g>
+  <g transform="translate(924 82)"><rect width="230" height="212" rx="12" fill="#091D27" stroke="#00A7D6" stroke-opacity=".72"/><path d="M0 54H230" stroke="#21414F"/><text x="18" y="27" class="micro" fill="#7596A4">04</text><text x="212" y="27" text-anchor="end" class="micro" fill="#00A7D6">OPERATE</text><circle cx="116" cy="88" r="18" fill="#0C2631" stroke="#00A7D6"/><circle class="pulse" cx="116" cy="88" r="5" fill="#00A7D6"/><text x="18" y="132" font-size="15" font-weight="700" fill="#EAF8FC">LOCAL TOOLCHAIN</text><text x="18" y="156" font-size="10" fill="#7596A4">lmstudio-zh-help · ngm</text><text x="18" y="174" font-size="10" fill="#7596A4">recovery utilities</text><path d="M18 192H212" stroke="#21414F"/><text x="18" y="207" font-size="9" fill="#00A7D6">ACCELERATE → INSPECT → RECOVER</text></g>
+  <g fill="#06131B" stroke="#00A7D6"><circle cx="310" cy="170" r="7"/><circle cx="602" cy="170" r="7"/><circle cx="894" cy="170" r="7"/></g>
+  <path d="M48 326H1154" stroke="#21414F"/><text x="48" y="352" class="micro" fill="#7596A4">OPERATING PRINCIPLES</text><text x="244" y="352" font-size="11" fill="#EAF8FC">LOCAL FIRST</text><text x="440" y="352" font-size="11" fill="#EAF8FC">INSPECTABLE BY DEFAULT</text><text x="716" y="352" font-size="11" fill="#EAF8FC">SAFE RESTORATION</text><text x="1154" y="352" text-anchor="end" font-size="11" fill="#00A7D6">SHIP USEFUL THINGS</text>
+  <rect x="1" y="1" width="1198" height="388" rx="18" fill="none" stroke="#00A7D6" stroke-opacity=".58"/>
+</svg>

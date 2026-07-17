@@ -1,65 +1,72 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="WAY TO AGI profile control plane" src="assets/hero-light.svg" width="100%">
+  <img alt="Way To AGI — agent desktop and AI developer tools" src="assets/hero-light.svg" width="100%">
 </picture>
 
-![profile](https://img.shields.io/badge/profile-Way--To--AGI-0EA5E9?style=flat-square&labelColor=102934) ![layers](https://img.shields.io/badge/layers-7-8B5CF6?style=flat-square&labelColor=102934)
+<p align="center">
+  <strong>Build tools that make AI workflows tangible, inspectable, and reversible.</strong><br>
+  <sub>打造真正可用、可验证、可恢复的 AI 开发者工具。</sub>
+</p>
 
-Build, inspect, benchmark, and operate AI-native developer workflows\.
+<p align="center">
+  <img alt="focus" src="https://img.shields.io/badge/FOCUS-Agent_Desktop-00A7D6?style=flat-square&labelColor=0B1B25">
+  <img alt="approach" src="https://img.shields.io/badge/APPROACH-Local_First-00A7D6?style=flat-square&labelColor=0B1B25">
+  <img alt="standard" src="https://img.shields.io/badge/STANDARD-Safe_Restore-00A7D6?style=flat-square&labelColor=0B1B25">
+</p>
 
-## Flagship systems
+## Featured systems
 
-| Repository | Role | Purpose |
+| System | Mission | Signal |
 | --- | --- | --- |
-| [`claude-buddy-studio`](https://github.com/Way-To-AGI/claude-buddy-studio) ![stars](https://img.shields.io/github/stars/Way-To-AGI/claude-buddy-studio?style=flat-square&label=%E2%98%85) | CUSTOMIZE | A CLI/TUI wizard for generating, applying, restoring, and diagnosing Claude Code buddy profiles\. |
-| [`lmstudio-zh-help`](https://github.com/Way-To-AGI/lmstudio-zh-help) ![stars](https://img.shields.io/github/stars/Way-To-AGI/lmstudio-zh-help?style=flat-square&label=%E2%98%85) | ACCELERATE | A reversible cross-platform LM Studio mirror switcher for faster model downloads in China\. |
-| [`mul-ai-model-token-speed-test`](https://github.com/Way-To-AGI/mul-ai-model-token-speed-test) ![stars](https://img.shields.io/github/stars/Way-To-AGI/mul-ai-model-token-speed-test?style=flat-square&label=%E2%98%85) | BENCHMARK | A React dashboard for side-by-side AI API latency and token-speed testing\. |
-| [`ai-chess`](https://github.com/Way-To-AGI/ai-chess) ![stars](https://img.shields.io/github/stars/Way-To-AGI/ai-chess?style=flat-square&label=%E2%98%85) | EXPERIMENT | An AI-versus-AI chess arena with move history and multi-model support\. |
-| [`ngm`](https://github.com/Way-To-AGI/ngm) ![stars](https://img.shields.io/github/stars/Way-To-AGI/ngm?style=flat-square&label=%E2%98%85) | OPERATE | A bilingual Go TUI for managing global npm packages across Node version managers\. |
-| [`remove_cursor_custom_mode`](https://github.com/Way-To-AGI/remove_cursor_custom_mode) ![stars](https://img.shields.io/github/stars/Way-To-AGI/remove_cursor_custom_mode?style=flat-square&label=%E2%98%85) | RECOVER | A cross-platform Cursor custom-mode manager with backups and protected deletion\. |
+| **[codex-theme-studio](https://github.com/Way-To-AGI/codex-theme-studio)** | Design, hot-switch, validate, and safely restore polished Codex desktop themes. | ![stars](https://img.shields.io/github/stars/Way-To-AGI/codex-theme-studio?style=flat-square&label=%E2%98%85&labelColor=0B1B25&color=00A7D6) |
+| **[cursor-theme-studio](https://github.com/Way-To-AGI/cursor-theme-studio)** | Build and apply reversible Cursor themes through an interactive Skill and CLI. | ![stars](https://img.shields.io/github/stars/Way-To-AGI/cursor-theme-studio?style=flat-square&label=%E2%98%85&labelColor=0B1B25&color=00A7D6) |
+| **[lmstudio-zh-help](https://github.com/Way-To-AGI/lmstudio-zh-help)** | Accelerate LM Studio model downloads in China with reversible mirror switching. | ![stars](https://img.shields.io/github/stars/Way-To-AGI/lmstudio-zh-help?style=flat-square&label=%E2%98%85&labelColor=0B1B25&color=00A7D6) |
+| **[claude-buddy-studio](https://github.com/Way-To-AGI/claude-buddy-studio)** | Generate, apply, diagnose, and restore Claude Code buddy profiles from a guided TUI. | ![stars](https://img.shields.io/github/stars/Way-To-AGI/claude-buddy-studio?style=flat-square&label=%E2%98%85&labelColor=0B1B25&color=00A7D6) |
 
-## Closed-loop architecture
+## System map
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/closed-loop-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/closed-loop-light.svg">
-  <img alt="WAY TO AGI architecture map" src="assets/closed-loop-light.svg" width="100%">
+  <img alt="Way To AGI toolchain system map" src="assets/closed-loop-light.svg" width="100%">
 </picture>
 
-## Module registry
+## Toolchain
 
-<details>
-<summary><strong>AI WORKFLOWS</strong> · 3 modules</summary>
+<details open>
+<summary><strong>DESKTOP SURFACES</strong> · Make AI tools feel native</summary>
 
-| Module | Purpose |
+| Project | What it does |
 | --- | --- |
-| [`claude-buddy-studio`](https://github.com/Way-To-AGI/claude-buddy-studio) | Customize Claude Code buddy profiles with safe backends and restore support\. |
-| [`mul-ai-model-token-speed-test`](https://github.com/Way-To-AGI/mul-ai-model-token-speed-test) | Measure model latency and streaming token throughput\. |
-| [`ai-chess`](https://github.com/Way-To-AGI/ai-chess) | Let multiple language models compete in a chess simulation\. |
+| [codex-theme-studio](https://github.com/Way-To-AGI/codex-theme-studio) | Creates and manages validated Codex desktop themes with live switching and safe restoration. |
+| [cursor-theme-studio](https://github.com/Way-To-AGI/cursor-theme-studio) | Brings the same controlled theming workflow to Cursor through loopback CDP. |
+| [claude-buddy-studio](https://github.com/Way-To-AGI/claude-buddy-studio) | Turns Claude Code companion configuration into a guided, diagnosable workflow. |
 
 </details>
 
 <details>
-<summary><strong>LOCAL AI ACCESS</strong> · 1 modules</summary>
+<summary><strong>MODEL LAB</strong> · Measure and experiment</summary>
 
-| Module | Purpose |
+| Project | What it does |
 | --- | --- |
-| [`lmstudio-zh-help`](https://github.com/Way-To-AGI/lmstudio-zh-help) | Accelerate LM Studio model downloads through Chinese mirrors\. |
+| [mul-ai-model-token-speed-test](https://github.com/Way-To-AGI/mul-ai-model-token-speed-test) | Compares model latency and streaming token throughput side by side. |
+| [ai-chess](https://github.com/Way-To-AGI/ai-chess) | Runs multi-model AI chess matches with move history and observable decisions. |
 
 </details>
 
 <details>
-<summary><strong>DEVELOPER OPERATIONS</strong> · 3 modules</summary>
+<summary><strong>LOCAL OPERATIONS</strong> · Keep the workstation fast and recoverable</summary>
 
-| Module | Purpose |
+| Project | What it does |
 | --- | --- |
-| [`ngm`](https://github.com/Way-To-AGI/ngm) | Manage global npm packages across multiple Node installations\. |
-| [`remove_cursor_custom_mode`](https://github.com/Way-To-AGI/remove_cursor_custom_mode) | Inspect and safely remove Cursor custom modes\. |
-| [`Trae-use-status`](https://github.com/Way-To-AGI/Trae-use-status) | Inspect Trae usage and remaining availability\. |
+| [lmstudio-zh-help](https://github.com/Way-To-AGI/lmstudio-zh-help) | Switches LM Studio download mirrors without requiring a proxy. |
+| [ngm](https://github.com/Way-To-AGI/ngm) | Manages global npm packages across fnm, nvm, n, and local Node installations. |
+| [remove_cursor_custom_mode](https://github.com/Way-To-AGI/remove_cursor_custom_mode) | Backs up, inspects, and safely removes Cursor custom modes. |
+| [Trae-use-status](https://github.com/Way-To-AGI/Trae-use-status) | Checks Trae usage and remaining availability in one click. |
 
 </details>
 
-<p align="center"><a href="https://github.com/Way-To-AGI">GitHub</a></p>
-
-<!-- Generated by profile-control-plane. Edit profile.yaml, not this file. -->
+<p align="center">
+  <sub>SHIP USEFUL THINGS · KEEP THEM REVERSIBLE</sub>
+</p>

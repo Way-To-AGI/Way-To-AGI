@@ -1,0 +1,31 @@
+version: 2
+github:
+  username: Way-To-AGI
+identity:
+  name: WAY TO AGI
+  headline: AGENT DESKTOP / AI DEVELOPER TOOLS
+  tagline: Build tools that make AI workflows tangible, inspectable, and reversible.
+  tagline_zh: 打造真正可用、可验证、可恢复的 AI 开发者工具。
+theme:
+  direction: precision-control-plane
+  accent: "#00A7D6"
+  dark_background: "#07141C"
+  light_background: "#F4F8FA"
+principles:
+  - Local first
+  - Inspectable by default
+  - Safe restoration
+pillars:
+  - name: CREATE
+    projects: [codex-theme-studio, cursor-theme-studio]
+  - name: CUSTOMIZE
+    projects: [claude-buddy-studio]
+  - name: BENCHMARK
+    projects: [mul-ai-model-token-speed-test, ai-chess]
+  - name: OPERATE
+    projects: [lmstudio-zh-help, ngm, remove_cursor_custom_mode, Trae-use-status]
+featured:
+  - codex-theme-studio
+  - cursor-theme-studio
+  - lmstudio-zh-help
+  - claude-buddy-studio
